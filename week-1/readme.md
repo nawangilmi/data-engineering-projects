@@ -18,8 +18,9 @@ This project is part of **Week 1: Python & CSV Foundations** in a Data Engineeri
 
 ## Dataset
 
-The script expects a CSV file with columns like:
+Dataset is from https://www.kaggle.com/datasets/zahidmughal2343/video-games-sale
 
+The script expects a CSV file with columns like:
 - `EU_Sales`
 - `NA_Sales`
 - `JP_Sales`
